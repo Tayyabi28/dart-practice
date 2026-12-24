@@ -6,6 +6,5 @@ void main() {
   kitchen.removeAt(0);
   kitchen[1] = 'bread';
   kitchen.sort();
-
   print(kitchen);
 }
