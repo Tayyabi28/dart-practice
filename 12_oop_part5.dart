@@ -1,5 +1,3 @@
-import 'dart:ffi';
-
 class Vehicle {
   String maker;
   int price;
