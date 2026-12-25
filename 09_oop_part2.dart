@@ -14,7 +14,7 @@ class MobileBalance {
     if (min <= 0) {
       print('wrong min');
     } else {
-      if (balance > cost) {
+      if (balance >= cost) {
         _balance -= cost;
       } else {
         print('insuffient balance');
